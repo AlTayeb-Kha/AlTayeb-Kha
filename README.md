@@ -28,6 +28,25 @@ Experienced in building SaaS applications, complex marketplaces, and business da
 
 ---
 
+
+## 📌 Professional Work & Contributions
+
+Most of my professional contributions have been made
+within private company repositories.
+
+For a more comprehensive overview of my professional
+experience, selected projects, technical skills,
+and career history, please visit my portfolio
+or download my resume.
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://altayebkhaled.site)
+[![Resume](https://img.shields.io/badge/Resume-Download_PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/AlTayeb-Khaled-CV.pdf)
+
+</div>
+
+
 ## 🛠️ Technical Skills
 
 ### Frontend Development
