@@ -42,8 +42,7 @@ or download my resume.
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://altayebkhaled.site)
-[![Resume](https://img.shields.io/badge/Resume-Download_PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/AlTayeb-Khaled-CV.pdf)
-
+[![Resume](https://img.shields.io/badge/Resume-Download_PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/AlTayeb-Kha/AlTayeb-Kha/raw/main/AL-TAYEB_KHALED_SAYED_Frontend_Engineer.pdf)
 </div>
 
 
